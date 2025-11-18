@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="8. Sınıf Fen Bilimleri Projem">
+    <title>Fen Bilimleri Projem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fen Bilimleri Projem</h1>
+        <nav>
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#hakkinda">Hakkında</a>
+            <a href="#galeri">Galeri</a>
+        </nav>
+    </header>
+
+    <section id="anasayfa">
+        <h2>Ana Sayfa</h2>
+        <p>Bu sitede fen projemi bulabilirsiniz. Basit ve anlaşılır bir şekilde hazırladım.</p>
+        <img src="https://via.placeholder.com/400x200" alt="Fen Bilimleri">
+    </section>
+
+    <section id="hakkinda">
+        <h2>Hakkımda</h2>
+        <p>Ben 8. sınıf öğrencisiyim ve bu sitede fen projemi paylaşıyorum. Amacım basit bir web sitesi oluşturmayı öğrenmek.</p>
+    </section>
+
+    <section id="galeri">
+        <h2>Galeri</h2>
+        <p>Projemle ilgili görseller burada yer alacak.</p>
+        <img src="https://via.placeholder.com/300x200" alt="Proje Görseli">
+        <img src="https://via.placeholder.com/300x200" alt="Proje Görseli">
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Fen Bilimleri Projem</p>
+    </footer>
+</body>
+</html>
+
+/* Genel Ayarlar */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+}
+
+/* Başlık ve Menü */
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+header nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Bölümler */
+section {
+    padding: 20px;
+    background-color: white;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+/* Görseller */
+img {
+    max-width: 100%;
+    border-radius: 5px;
+    display: block;
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+}
